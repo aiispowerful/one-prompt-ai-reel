@@ -1,0 +1,1 @@
+Write a [30 sec] vertical 9:16 reel script about [your idea]. Mood: [warm / scary / funny]. Main character: [age, look, clothes]. Setting: [place, time of day]. Then break it into 5-6 shots and return JSON only. For each shot give shot_no, duration, camera_angle, camera_movement, character, action, setting, lighting, dialogue

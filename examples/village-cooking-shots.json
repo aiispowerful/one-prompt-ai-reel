@@ -1,0 +1,68 @@
+[
+  {
+    "shot_no": 1,
+    "duration": "5 sec",
+    "camera_angle": "wide establishing shot, low to the ground",
+    "camera_movement": "slow push in",
+    "character": "elderly Indian grandmother, silver hair in a bun, faded cotton saree, simple gold bangles",
+    "action": "the village wakes up as soft sunlight hits mud houses and a dirt path",
+    "setting": "old Indian village lane at sunrise, neem trees, a few clay pots near doorways",
+    "lighting": "warm golden sunrise, soft haze, long shadows",
+    "dialogue": ""
+  },
+  {
+    "shot_no": 2,
+    "duration": "5 sec",
+    "camera_angle": "medium tracking shot",
+    "camera_movement": "slow follow from behind, then around to the side",
+    "character": "elderly Indian grandmother, silver hair in a bun, faded cotton saree, simple gold bangles",
+    "action": "she walks from the house into the courtyard, carrying a small steel plate of dough",
+    "setting": "village courtyard with a chulha in the corner, smoke just starting to rise",
+    "lighting": "warm cinematic sunrise light from the left, soft fill on her face",
+    "dialogue": "Chai ubal rahi hai..."
+  },
+  {
+    "shot_no": 3,
+    "duration": "5 sec",
+    "camera_angle": "medium shot, slightly low",
+    "camera_movement": "slow dolly in",
+    "character": "elderly Indian grandmother, silver hair in a bun, faded cotton saree, simple gold bangles",
+    "action": "she sits by the chulha, adds cow dung cakes and wood, and lights the fire with a small stick",
+    "setting": "close to the clay chulha in the courtyard, brass vessels nearby",
+    "lighting": "warm firelight mixed with sunrise, glow on her hands and saree",
+    "dialogue": ""
+  },
+  {
+    "shot_no": 4,
+    "duration": "5 sec",
+    "camera_angle": "close-up",
+    "camera_movement": "very slow pan across the hands and the pan",
+    "character": "elderly Indian grandmother, silver hair in a bun, faded cotton saree, simple gold bangles",
+    "action": "her hands flatten a roti and place it on the hot tawa, edges puff up",
+    "setting": "chulha close-up, tawa, dough, a small bowl of ghee",
+    "lighting": "warm cinematic light, fire under the tawa, highlights on oil and steel",
+    "dialogue": ""
+  },
+  {
+    "shot_no": 5,
+    "duration": "5 sec",
+    "camera_angle": "medium close-up, eye level",
+    "camera_movement": "gentle handheld, almost still",
+    "character": "elderly Indian grandmother, silver hair in a bun, faded cotton saree, simple gold bangles",
+    "action": "she flips the roti, smiles softly, and brushes a little ghee on top",
+    "setting": "courtyard kitchen, smoke rising, morning light through the trees",
+    "lighting": "warm golden light with soft smoke in the air",
+    "dialogue": "Garam garam roti, beta."
+  },
+  {
+    "shot_no": 6,
+    "duration": "5 sec",
+    "camera_angle": "wide shot, slightly high",
+    "camera_movement": "slow pull out",
+    "character": "elderly Indian grandmother, silver hair in a bun, faded cotton saree, simple gold bangles",
+    "action": "she plates the rotis, stands up slowly, and walks back toward the house as the village stays quiet",
+    "setting": "full courtyard and village houses at sunrise, smoke from the chulha drifting up",
+    "lighting": "warm cinematic sunrise, soft haze, gentle backlight",
+    "dialogue": ""
+  }
+]
